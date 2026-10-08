@@ -1,0 +1,4 @@
+VAKNA!
+GUI visible: true; elapsed seconds: 2.3365511; domain seconds: 2
+Alarm indication: Alarm is triggered at [Mon 00:00:01 Alarmet �r true]
+PASS: nominal one-second clock, alarm indication, continued ticking

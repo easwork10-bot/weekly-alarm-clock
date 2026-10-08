@@ -22,3 +22,12 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Future build output (existing tracked binaries are documented, not deleted)
+/target/
+/bin/
+/out/
+
+# Java IDE-generated project state
+.idea/
+*.iml

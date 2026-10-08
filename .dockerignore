@@ -1,0 +1,10 @@
+.git
+.idea
+*.iml
+target
+out
+bin
+*.class
+*.log
+audit-evidence
+tools

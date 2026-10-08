@@ -1,0 +1,7 @@
+C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\WeeklyAlarmClock\WeeklyAlarmClock\GUI\CounterGUI.java:254: warning: [serial] serializable class CounterGUI.CircleView has no definition of serialVersionUID
+	public class CircleView extends JPanel {
+	       ^
+C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\WeeklyAlarmClock\WeeklyAlarmClock\GUI\CounterGUI.java:29: warning: [serial] serializable class CounterGUI has no definition of serialVersionUID
+public class CounterGUI extends JFrame {
+       ^
+2 warnings

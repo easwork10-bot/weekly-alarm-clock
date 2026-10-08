@@ -1,0 +1,51 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 712B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/maven:3.9.9-eclipse-temurin-11@sha256:8d3b35643e52d707b16a3e9b52698be1b75c2b45beb5d0e37d35e881f0a18ced
+#2 DONE 0.2s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 108B 0.0s done
+#3 DONE 0.2s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [build 1/6] FROM docker.io/library/maven:3.9.9-eclipse-temurin-11@sha256:8d3b35643e52d707b16a3e9b52698be1b75c2b45beb5d0e37d35e881f0a18ced
+#5 resolve docker.io/library/maven:3.9.9-eclipse-temurin-11@sha256:8d3b35643e52d707b16a3e9b52698be1b75c2b45beb5d0e37d35e881f0a18ced 0.2s done
+#5 DONE 0.2s
+
+#4 [internal] load build context
+#4 transferring context: 2.13kB 0.0s done
+#4 DONE 0.0s
+
+#6 [build 2/6] WORKDIR /workspace
+#6 CACHED
+
+#7 [build 3/6] COPY pom.xml ./
+#7 CACHED
+
+#8 [build 4/6] COPY WeeklyAlarmClock/WeeklyAlarmClock ./WeeklyAlarmClock/WeeklyAlarmClock
+#8 CACHED
+
+#9 [build 5/6] COPY src/test ./src/test
+#9 CACHED
+
+#10 [build 6/6] RUN mvn -B clean verify
+#10 CACHED
+
+#11 [artifacts 1/2] COPY --from=build /workspace/target/weekly-alarm-clock.jar /weekly-alarm-clock.jar
+#11 DONE 0.3s
+
+#12 [artifacts 2/2] COPY --from=build /workspace/target/surefire-reports /test-reports
+#12 DONE 0.3s
+
+#13 exporting to client directory
+#13 copying files 32B
+#13 copying files 51.43kB 0.3s done
+#13 DONE 0.4s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/fis0iqp5muslt5c053z2d6a4a

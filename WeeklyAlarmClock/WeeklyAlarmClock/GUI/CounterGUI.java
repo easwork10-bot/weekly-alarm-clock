@@ -84,7 +84,7 @@ public class CounterGUI extends JFrame {
 		add(TabbedPaneDigital);
 
 		// TickTack
-		Timer timer = new Timer(1, new ActionListener() {
+		Timer timer = new Timer(1000, new ActionListener() {
 			@Override
 			public void actionPerformed(ActionEvent e) {
 				// Update the time and set it in the JTextArea
@@ -258,7 +258,7 @@ public class CounterGUI extends JFrame {
 
 		public CircleView(WeekAlarmClock clock) {
 			setBackground(Color.black);
-			Timer timer = new Timer(1, e -> {
+			Timer timer = new Timer(1000, e -> {
 				updateAngle(clock);
 				repaint();
 			});

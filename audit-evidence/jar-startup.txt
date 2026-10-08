@@ -1,0 +1,2 @@
+Executable JAR startup: title=Klocka, visible handle=78449214
+Original close behavior hides window but leaves Swing timers running; stopped only this validation process.

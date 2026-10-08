@@ -1,0 +1,47 @@
+[INFO] Scanning for projects...
+[INFO]
+[INFO] -------------------< se.bedder12:weekly-alarm-clock >-------------------
+[INFO] Building weekly-alarm-clock 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- resources:3.3.1:resources (default-resources) @ weekly-alarm-clock ---
+[INFO] skip non existing resourceDirectory C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\src\main\resources
+[INFO]
+[INFO] --- compiler:3.13.0:compile (default-compile) @ weekly-alarm-clock ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 16 source files with javac [debug release 8] to target\classes
+[INFO]
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ weekly-alarm-clock ---
+[INFO] skip non existing resourceDirectory C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\src\test\resources
+[INFO]
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ weekly-alarm-clock ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug release 8] to target\test-classes
+[INFO]
+[INFO] --- surefire:3.5.2:test (default-test) @ weekly-alarm-clock ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running alarm.AlarmManagerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.232 s -- in alarm.AlarmManagerTest
+[INFO] Running clock.WeekAlarmClockTest
+VAKNA!
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.959 s -- in clock.WeekAlarmClockTest
+[INFO] Running counter.CounterTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in counter.CounterTest
+[INFO] Running time.TimeTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.102 s -- in time.TimeTest
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.241 s
+[INFO] Finished at: 2026-10-08T20:47:04+02:00
+[INFO] ------------------------------------------------------------------------
