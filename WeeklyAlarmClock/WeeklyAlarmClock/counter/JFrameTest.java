@@ -1,20 +1,14 @@
 package counter;
 
-import javax.swing.SwingUtilities;
-
 import GUI.CounterGUI;
-import GUI.CounterGUI.CircleView;
-import alarm.Alarm;
 import clock.WeekAlarmClock;
+import javax.swing.SwingUtilities;
 
 public class JFrameTest {
 
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+    public static void main(String[] args) {
 
-		WeekAlarmClock week = new WeekAlarmClock();
-		SwingUtilities.invokeLater(() -> new CounterGUI(week));
-		
-	}
-
+        WeekAlarmClock week = new WeekAlarmClock();
+        SwingUtilities.invokeLater(() -> new CounterGUI(week));
+    }
 }

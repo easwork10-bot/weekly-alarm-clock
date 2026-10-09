@@ -136,3 +136,7 @@ Exports the JAR and test reports. The scratch artifacts stage is not a runnable 
 - CircularCounter.toString still dereferences a nullable next counter; it is not used for normal clock display.
 
 These original limitations are recorded for a later, separately scoped pass rather than concealed by the successful build.
+
+## Conservative cleanup
+
+See [CLEANUP.md](CLEANUP.md) for the behavior-preserving quality pass and validation.

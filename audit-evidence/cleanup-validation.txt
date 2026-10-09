@@ -1,0 +1,105 @@
+Weekly Alarm Clock cleanup validation, 2026-10-09
+
+Alarm cleanup baseline-test
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 s -- in time.TimeTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.707 s
+[INFO] Finished at: 2026-10-09T11:33:28+02:00
+[INFO] ------------------------------------------------------------------------
+
+Alarm cleanup baseline-package
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ weekly-alarm-clock ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.709 s
+[INFO] Finished at: 2026-10-09T11:33:33+02:00
+[INFO] ------------------------------------------------------------------------
+
+Alarm cleanup group1
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in time.TimeTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.908 s
+[INFO] Finished at: 2026-10-09T11:34:45+02:00
+[INFO] ------------------------------------------------------------------------
+
+Alarm cleanup group2
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in time.TimeTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.591 s
+[INFO] Finished at: 2026-10-09T11:35:33+02:00
+[INFO] ------------------------------------------------------------------------
+
+Alarm cleanup final-test
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in time.TimeTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.542 s
+[INFO] Finished at: 2026-10-09T11:36:36+02:00
+[INFO] ------------------------------------------------------------------------
+
+Alarm cleanup final-package
+[INFO] 
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ weekly-alarm-clock ---
+[INFO] Building jar: C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\target\weekly-alarm-clock.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.039 s
+[INFO] Finished at: 2026-10-09T11:36:41+02:00
+[INFO] ------------------------------------------------------------------------
+
+Alarm cleanup docker
+#11 exporting layers
+#11 exporting layers 0.9s done
+#11 exporting manifest sha256:5dbc014f7107b955146f9579697463d304de5b0a122ae850c592b9b112939005 0.0s done
+#11 exporting config sha256:96cfb9aaea7cc228ba2010fb32c632e2f78fc3e00d984341ce82a5b366a590e2 0.0s done
+#11 exporting attestation manifest sha256:8b141c546ab08e30d2b9d4d746eb65d95c9e7ff9841bfe979f9a36642c48c16d 0.0s done
+#11 exporting manifest list sha256:99f74e846508ece257b250ac4c12424f2fa410813c9d9711937c7df09a6c8877 0.0s done
+#11 naming to docker.io/library/weekly-alarm-clock:latest done
+#11 unpacking to docker.io/library/weekly-alarm-clock:latest
+#11 unpacking to docker.io/library/weekly-alarm-clock:latest 0.5s done
+#11 DONE 1.6s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/95sfncvuyign4rvljbc1zdvoj
+
+Alarm cleanup gui
+VAKNA!
+GUI visible: true; elapsed seconds: 2.3103018; domain seconds: 2
+Alarm indication: Alarm is triggered at [Mon 00:00:01 Alarmet �r true]
+PASS: nominal one-second clock, alarm indication, continued ticking
