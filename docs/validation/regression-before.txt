@@ -6,14 +6,14 @@
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO]
 [INFO] --- resources:3.3.1:resources (default-resources) @ weekly-alarm-clock ---
-[INFO] skip non existing resourceDirectory C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\src\main\resources
+[INFO] skip non existing resourceDirectory <project-root>\src\main\resources
 [INFO]
 [INFO] --- compiler:3.13.0:compile (default-compile) @ weekly-alarm-clock ---
 [INFO] Recompiling the module because of changed source code.
 [INFO] Compiling 16 source files with javac [debug release 8] to target\classes
 [INFO]
 [INFO] --- resources:3.3.1:testResources (default-testResources) @ weekly-alarm-clock ---
-[INFO] skip non existing resourceDirectory C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\src\test\resources
+[INFO] skip non existing resourceDirectory <project-root>\src\test\resources
 [INFO]
 [INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ weekly-alarm-clock ---
 [INFO] Recompiling the module because of changed dependency.
@@ -328,7 +328,7 @@ org.opentest4j.AssertionFailedError: expected: <0> but was: <24>
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project weekly-alarm-clock: There are test failures.
 [ERROR]
-[ERROR] See C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\target\surefire-reports for the individual test results.
+[ERROR] See <project-root>\target\surefire-reports for the individual test results.
 [ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
 [ERROR] -> [Help 1]
 [ERROR]

@@ -6,13 +6,13 @@
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO]
 [INFO] --- resources:3.3.1:resources (default-resources) @ weekly-alarm-clock ---
-[INFO] skip non existing resourceDirectory C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\src\main\resources
+[INFO] skip non existing resourceDirectory <project-root>\src\main\resources
 [INFO]
 [INFO] --- compiler:3.13.0:compile (default-compile) @ weekly-alarm-clock ---
 [INFO] Nothing to compile - all classes are up to date.
 [INFO]
 [INFO] --- resources:3.3.1:testResources (default-testResources) @ weekly-alarm-clock ---
-[INFO] skip non existing resourceDirectory C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\src\test\resources
+[INFO] skip non existing resourceDirectory <project-root>\src\test\resources
 [INFO]
 [INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ weekly-alarm-clock ---
 [INFO] Nothing to compile - all classes are up to date.
@@ -39,7 +39,7 @@ VAKNA!
 [INFO]
 [INFO]
 [INFO] --- jar:3.4.2:jar (default-jar) @ weekly-alarm-clock ---
-[INFO] Building jar: C:\Users\Kickfooter\Desktop\Projekts\weekly-alarm-clock\target\weekly-alarm-clock.jar
+[INFO] Building jar: <project-root>\target\weekly-alarm-clock.jar
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
