@@ -6,5 +6,5 @@ out
 bin
 *.class
 *.log
-audit-evidence
+docs
 tools
